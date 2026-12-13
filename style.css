@@ -1,0 +1,37 @@
+/* Rocket Yeet: synthwave gece mavisi, camgöbeği ve pembe vurgu, sarı ana düğme */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1c0d54 0%, #2a0f5c 55%, #140534 100%);
+  color: #ece8ff;
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 40px 22px 64px; }
+h1 {
+  margin: 0;
+  font-size: 40px;
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: .5px;
+  background: linear-gradient(90deg, #8ff8ff, #ff5fb4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+h2 { margin-top: 40px; color: #3fe9ff; font-style: italic; border-bottom: 1px solid #3a2a80; padding-bottom: 6px; }
+h3 { margin-bottom: 4px; color: #ffd21f; font-size: 17px; }
+a { color: #3fe9ff; }
+.sub { color: #c9b0ff; margin-top: 6px; }
+.date { color: #8d7cc0; font-size: 13px; }
+.back { margin-top: 40px; }
+section { background: rgba(20, 10, 60, .45); border: 1px solid #3a2a80; border-radius: 14px; padding: 4px 22px 18px; margin-top: 24px; }
+.home { text-align: center; padding-top: 80px; }
+.icon { width: 132px; height: 132px; border-radius: 30px; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+nav { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 30px 0; }
+.button {
+  display: inline-block; padding: 12px 22px; border-radius: 12px; font-weight: 800; font-style: italic;
+  text-decoration: none; color: #1d1456; background: linear-gradient(180deg, #ffe45c, #ff9a1f);
+  border: 2px solid #1d1456;
+}
+.button.ghost { color: #ece8ff; background: rgba(63, 233, 255, .1); border-color: #3fe9ff; }
